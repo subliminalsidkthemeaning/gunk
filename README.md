@@ -4,7 +4,7 @@ He lives on your taskbar. He thinks he's a criminal genius. He isn't.
 
 https://gunk.wtf
 
-![Gunk celebrates too early and falls off the taskbar](gunk.gif)
+![Gunk celebrates too early and falls off the taskbar](flawless.gif)
 
 ## Get him
 
