@@ -1,0 +1,6 @@
+.cli/
+.packages/
+.sdk/
+bin/
+obj/
+__pycache__/

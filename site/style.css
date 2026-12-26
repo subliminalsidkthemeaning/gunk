@@ -1,0 +1,45 @@
+:root { --yellow: #ffdc18; --ink: #171321; --red: #ed1929; --px: 1; }
+* { box-sizing: border-box; }
+html { background: var(--yellow); }
+body { margin: 0; padding: 44px 20px 190px; color: var(--ink); font: 400 16px/1.5 Verdana, sans-serif; overflow-x: hidden; }
+main, footer { margin-left: 0; }
+h1 { margin: 0 0 30px; line-height: 0; }
+h1 img { width: calc(288px * var(--px)); height: auto; image-rendering: pixelated; }
+h2 { font: inherit; margin: 0 0 14px; text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 4px; text-underline-offset: 6px; }
+p { margin: 0; max-width: 37em; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover { text-decoration-color: var(--red); }
+a:focus-visible, video:focus-visible { outline: 4px solid var(--red); outline-offset: 3px; }
+.get { margin: 28px 0 12px; }
+#download { display: inline-block; background: var(--ink); color: var(--yellow); padding: 15px 34px 17px; font-size: 18px; text-decoration: none; }
+#download:hover { background: var(--red); color: var(--yellow); }
+video { display: block; background: var(--ink); }
+.wide { width: 100%; max-width: 920px; height: auto; margin-top: 64px; }
+section { margin-top: 84px; }
+ul { list-style: none; margin: 0; padding: 0; }
+li + li { margin-top: 30px; }
+li video { width: 480px; max-width: 100%; height: auto; margin-bottom: 10px; }
+footer { margin-top: 84px; }
+#gunk { position: fixed; left: 0; bottom: 0; width: 144px; height: 200px; image-rendering: pixelated; pointer-events: none; touch-action: none; z-index: 2; }
+@media (min-width: 640px) {
+  :root { --px: 2; }
+  body { padding: 60px 48px 200px; font-size: 17px; }
+  li { display: flex; align-items: flex-end; }
+  li video { margin: 0 28px 0 0; flex: none; }
+  li p { padding-bottom: 6px; }
+}
+@media (min-width: 1000px) {
+  :root { --px: 3; }
+  body { padding: 72px 0 230px 104px; font-size: 18px; }
+  #gunk { width: 216px; height: 300px; }
+  .wide { margin-left: 31px; max-width: min(920px, calc(100vw - 180px)); }
+  li:nth-child(2) { margin-left: 119px; }
+  li:nth-child(3) { margin-left: 46px; }
+  li:nth-child(5) { margin-left: 163px; }
+  li:nth-child(6) { margin-left: 70px; }
+  section:nth-of-type(2) { margin-left: 212px; }
+}
+@media (min-width: 1700px) {
+  :root { --px: 4; }
+  body { padding-left: 190px; }
+}

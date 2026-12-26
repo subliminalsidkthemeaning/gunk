@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup>
+<TargetFramework>net10.0-windows10.0.26100.0</TargetFramework>
+<SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
+<PlatformTarget>x64</PlatformTarget>
+<OutputType>WinExe</OutputType>
+<UseWindowsForms>true</UseWindowsForms>
+<ImplicitUsings>enable</ImplicitUsings>
+<Nullable>enable</Nullable>
+<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+<NuGetAudit>false</NuGetAudit>
+<ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+<Version>1.0.0</Version>
+<InvariantGlobalization>true</InvariantGlobalization>
+</PropertyGroup>
+<PropertyGroup Condition="'$(Lab)'=='true'"><DefineConstants>$(DefineConstants);LAB</DefineConstants></PropertyGroup>
+<ItemGroup Condition="'$(Lab)'!='true'"><Compile Remove="lab/**" /></ItemGroup>
+<ItemGroup><EmbeddedResource Include="art.bin" /></ItemGroup>
+</Project>

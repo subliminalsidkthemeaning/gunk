@@ -1,0 +1,1 @@
+enum Motion { Walk, Hip, Idle, Run, Sneak, Jump, Fall, Land, Plant, Sit, Sleep, Grab, Dizzy, Push, Pounce, Laugh, Dust, Climb, Peek, Clap, Shuffle, Victory, Cry, Tongue, Type, Carry, Eat, Knock, Stomp, Death, Mimic }
